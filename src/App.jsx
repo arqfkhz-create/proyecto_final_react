@@ -5,7 +5,7 @@ function App() {
 
   return (
     <>
-      <h1>Mi primer React</h1>
+      <h1>Cambiando Titulo</h1>
     </>
   )
 }
